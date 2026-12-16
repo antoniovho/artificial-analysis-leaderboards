@@ -12,7 +12,7 @@
       "total_pages": 5,
       "has_more": true
     },
-    "fetched_at": "2026-12-16T01:04:43.296938+00:00"
+    "fetched_at": "2026-12-16T15:56:13.142649+00:00"
   },
   "models": [
     {
@@ -17212,7 +17212,7 @@
         "artificial_analysis_finance_and_accounting_index": 45,
         "artificial_analysis_strategy_and_ops_index": 53,
         "artificial_analysis_legal_index": 40,
-        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_healthcare_and_medical_index": 44,
         "artificial_analysis_engineering_index": 45,
         "artificial_analysis_economics_index": 43
       },
